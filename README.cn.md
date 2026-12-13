@@ -48,22 +48,22 @@ x install doxygen
 
 ## 流行度
 
-- **Star**: 6,641 · **Fork**: 1,386 · **开放 issue**: 8,326 · **贡献者**: 311
+- **Star**: 6,640 · **Fork**: 1,386 · **开放 issue**: 8,327 · **贡献者**: 311
 
 ## 累计统计
 
-- **发布数**: 21 · **已合并 PR**: 3483 · **开放 PR**: 202 · **已关闭 issue**: 6606 · **开放 issue**: 1720 · **提交数**: 13724
+- **发布数**: 21 · **已合并 PR**: 3483 · **开放 PR**: 203 · **已关闭 issue**: 6606 · **开放 issue**: 1721 · **提交数**: 13724
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 28 | 4 | 1 | 12 | 109 |
-| last60d | 2026-10-13 | 0 | 62 | 5 | 4 | 36 | 227 |
-| 90d | 2026-09-13 | 0 | 80 | 5 | 4 | 54 | 281 |
-| last180d | 2026-06-15 | 1 | 165 | 7 | 23 | 74 | 590 |
-| 360d | 2025-12-17 | 4 | 354 | 12 | 88 | 100 | 1321 |
-| last720d | 2024-12-22 | 9 | 592 | 22 | 284 | 204 | 2304 |
+| 30d | 2026-11-13 | 0 | 27 | 5 | 1 | 13 | 72 |
+| last60d | 2026-10-14 | 0 | 61 | 6 | 4 | 37 | 214 |
+| 90d | 2026-09-14 | 0 | 79 | 6 | 4 | 53 | 255 |
+| last180d | 2026-06-16 | 1 | 163 | 8 | 23 | 75 | 562 |
+| 360d | 2025-12-18 | 4 | 354 | 13 | 88 | 100 | 1299 |
+| last720d | 2024-12-23 | 9 | 590 | 23 | 284 | 204 | 2303 |
 
 ## Release 资产
 
@@ -80,25 +80,6 @@ x install doxygen
 | [doxygen_manual-1.18.0.chm.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen_manual-1.18.0.chm.zip) | 14.4 MiB | `other` |
 | [doxygen_manual-1.18.0.pdf.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen_manual-1.18.0.pdf.zip) | 1.5 MiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/doxygen) 上共有 **265** 个发行版报告此项目。**68** 个 ✅ 已是最新上游版本，**144** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.15.0` | 🪦 legacy |
-| Debian 14 | `1.15.0` | 🪦 legacy |
-| Debian 13 | `1.9.8` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.15.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.9.8` | ⚠️ outdated |
-| Arch | `1.18.0` | ✅ latest |
-| Homebrew | `1.18.0` | ✅ latest |
-| Fedora rawhide | `1.18.0` | ✅ latest |
-| Nix unstable | `1.17.0` | ⚠️ outdated |
-| Void | `1.14.0` | ⚠️ outdated |
-| Alpine edge | `1.18.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.18.0` | ✅ latest |
-
 ## 改进这些数据
 
 doxygen 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `doxygen` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -108,4 +89,4 @@ doxygen 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T16:19:42Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T13:42:05Z._
