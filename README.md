@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,640 · **Forks**: 1,388 · **Open issues**: 8,329 · **Contributors**: 311
+- **Stars**: 6,638 · **Forks**: 1,390 · **Open issues**: 8,331 · **Contributors**: 311
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 3484 · **Open PRs**: 204 · **Closed issues**: 6606 · **Open issues**: 1723 · **Commits**: 13732
+- **Releases**: 21 · **Merged PRs**: 3484 · **Open PRs**: 207 · **Closed issues**: 6606 · **Open issues**: 1725 · **Commits**: 13732
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 24 | 6 | 0 | 14 | 80 |
-| last60d | 2026-10-17 | 0 | 61 | 7 | 3 | 35 | 222 |
-| 90d | 2026-09-17 | 0 | 76 | 7 | 4 | 53 | 263 |
-| last180d | 2026-06-19 | 1 | 159 | 9 | 21 | 77 | 570 |
-| 360d | 2025-12-21 | 4 | 351 | 14 | 88 | 102 | 1307 |
-| last720d | 2024-12-26 | 9 | 589 | 23 | 284 | 205 | 2299 |
+| 30d | 2026-11-17 | 0 | 24 | 8 | 0 | 16 | 80 |
+| last60d | 2026-10-18 | 0 | 61 | 10 | 3 | 36 | 222 |
+| 90d | 2026-09-18 | 0 | 75 | 10 | 4 | 55 | 263 |
+| last180d | 2026-06-20 | 1 | 159 | 12 | 21 | 79 | 570 |
+| 360d | 2025-12-22 | 4 | 351 | 17 | 88 | 104 | 1307 |
+| last720d | 2024-12-27 | 9 | 589 | 26 | 284 | 207 | 2291 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for doxygen lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:28:45Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:34:32Z._
