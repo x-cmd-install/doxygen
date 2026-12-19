@@ -1,18 +1,50 @@
-- repo: aix_osp
-  srcname: doxygen
+- repo: aosc
+  srcname: app-doc/doxygen
+  binname: doxygen
   visiblename: doxygen
-  version: 1.8.3
-  origversion: 1.8.3-1
-  status: legacy
-  vulnerable: true
-- repo: xrepo
-  srcname: doxygen
-  visiblename: doxygen
-  version: 1.9.6
+  version: 1.16.0
   origversion: null
-  status: legacy
+  status: outdated
+  summary: A documentation system for C/C++
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - doc
+- repo: adelie_current
+  subrepo: user
+  srcname: doxygen
+  binname: doxygen
+  visiblename: doxygen
+  version: 1.8.20
+  origversion: 1.8.20-r0
+  status: outdated
+  summary: A documentation system for C++, C, Java, IDL, and PHP
+  maintainers:
+    - fallback-mnt-adelie@repology
   licenses:
-    - GPL-2.0
+    - GPL-2.0-only
+- repo: adelie_current
+  subrepo: user
+  srcname: doxygen
+  binname: doxygen-dbg
+  visiblename: doxygen-dbg
+  version: 1.8.20
+  origversion: 1.8.20-r0
+  status: outdated
+  summary: A documentation system for C++, C, Java, IDL, and PHP (debug symbols)
+  maintainers:
+    - fallback-mnt-adelie@repology
+  licenses:
+    - GPL-2.0-only
+- repo: aerynos
+  srcname: doxygen
+  visiblename: doxygen
+  version: 1.18.0
+  origversion: null
+  status: newest
+  summary: The de-facto standard tool for generating documentation from annotated C++ sources
+  licenses:
+    - GPL-2.0-only
 - repo: aixtoolbox
   srcname: doxygen
   visiblename: doxygen
@@ -66,41 +98,6 @@
     - GPL+
   categories:
     - Unspecified
-- repo: adelie_current
-  subrepo: user
-  srcname: doxygen
-  binname: doxygen
-  visiblename: doxygen
-  version: 1.8.20
-  origversion: 1.8.20-r0
-  status: outdated
-  summary: A documentation system for C++, C, Java, IDL, and PHP
-  maintainers:
-    - fallback-mnt-adelie@repology
-  licenses:
-    - GPL-2.0-only
-- repo: adelie_current
-  subrepo: user
-  srcname: doxygen
-  binname: doxygen-dbg
-  visiblename: doxygen-dbg
-  version: 1.8.20
-  origversion: 1.8.20-r0
-  status: outdated
-  summary: A documentation system for C++, C, Java, IDL, and PHP (debug symbols)
-  maintainers:
-    - fallback-mnt-adelie@repology
-  licenses:
-    - GPL-2.0-only
-- repo: aerynos
-  srcname: doxygen
-  visiblename: doxygen
-  version: 1.18.0
-  origversion: null
-  status: newest
-  summary: The de-facto standard tool for generating documentation from annotated C++ sources
-  licenses:
-    - GPL-2.0-only
 - repo: almalinux_9
   subrepo: CRB
   srcname: doxygen
@@ -212,21 +209,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-2.0-or-later
-- repo: mageia_10
-  subrepo: core/release
-  srcname: doxygen
-  binnames:
-    - doxygen
-    - doxygen-doxywizard
-  visiblename: doxygen
-  version: 1.16.1
-  origversion: 1:1.16.1-1.mga10
-  status: outdated
-  summary: A documentation system for C/C++
-  licenses:
-    - GPLv2+
-  categories:
-    - Development/Other
 - repo: alpine_3_22
   subrepo: main
   srcname: doxygen
@@ -292,6 +274,21 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-2.0-or-later
+- repo: apertis_v2026
+  subrepo: v2026/development
+  srcname: doxygen
+  binnames:
+    - doxygen
+    - doxygen-latex
+    - doxygen-doc
+    - doxygen-gui
+    - doxygen-doxyparse
+  visiblename: doxygen
+  version: 1.9.8
+  origversion: 1.9.8+ds-2.1+apertis2
+  status: outdated
+  maintainers:
+    - paolo.greppi@libpf.com
 - repo: alpine_3_25
   subrepo: main
   srcname: doxygen
@@ -382,18 +379,6 @@
     - GPLv2+
   categories:
     - Development/Other
-- repo: aosc
-  srcname: app-doc/doxygen
-  binname: doxygen
-  visiblename: doxygen
-  version: 1.16.0
-  origversion: null
-  status: outdated
-  summary: A documentation system for C/C++
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - doc
 - repo: apertis_v2023
   subrepo: v2023/development
   srcname: doxygen
@@ -439,38 +424,6 @@
   status: outdated
   maintainers:
     - paolo.greppi@libpf.com
-- repo: apertis_v2026
-  subrepo: v2026/development
-  srcname: doxygen
-  binnames:
-    - doxygen
-    - doxygen-latex
-    - doxygen-doc
-    - doxygen-gui
-    - doxygen-doxyparse
-  visiblename: doxygen
-  version: 1.9.8
-  origversion: 1.9.8+ds-2.1+apertis2
-  status: outdated
-  maintainers:
-    - paolo.greppi@libpf.com
-- repo: raspbian_stable
-  subrepo: main
-  srcname: doxygen
-  binnames:
-    - doxygen
-    - doxygen-latex
-    - doxygen-doc
-    - doxygen-gui
-    - doxygen-doxyparse
-  visiblename: doxygen
-  version: 1.9.8
-  origversion: 1.9.8+ds-2.1
-  status: outdated
-  maintainers:
-    - paolo.greppi@libpf.com
-  categories:
-    - devel
 - repo: apertis_v2027
   subrepo: v2027dev1/development
   srcname: doxygen
@@ -523,23 +476,23 @@
 - repo: artix
   subrepo: world
   srcname: doxygen
-  binname: doxygen-docs
-  visiblename: doxygen-docs
-  version: 1.18.0
-  origversion: 1.18.0-2
-  status: newest
-  summary: Developer documentation for doxygen
-  licenses:
-    - GPL-2.0-or-later
-- repo: artix
-  subrepo: world
-  srcname: doxygen
   binname: doxygen
   visiblename: doxygen
   version: 1.18.0
   origversion: 1.18.0-2
   status: newest
   summary: Documentation system for C++, C, Java, IDL and PHP
+  licenses:
+    - GPL-2.0-or-later
+- repo: artix
+  subrepo: world
+  srcname: doxygen
+  binname: doxygen-docs
+  visiblename: doxygen-docs
+  version: 1.18.0
+  origversion: 1.18.0-2
+  status: newest
+  summary: Developer documentation for doxygen
   licenses:
     - GPL-2.0-or-later
 - repo: centos_8
@@ -761,19 +714,6 @@
   origversion: null
   status: outdated
   summary: Generate documentation from source code
-- repo: gentoo
-  srcname: app-text/doxygen
-  visiblename: app-text/doxygen
-  version: "9999"
-  origversion: null
-  status: rolling
-  summary: Documentation system for most programming languages
-  maintainers:
-    - tamiko@gentoo.org
-  licenses:
-    - GPL-2
-  categories:
-    - app-text
 - repo: chromebrew
   srcname: doxygen
   visiblename: doxygen
@@ -1042,6 +982,17 @@
     - paolo.greppi@libpf.com
   categories:
     - devel
+- repo: nix_stable_25_05
+  srcname: doxygen
+  visiblename: doxygen
+  version: 1.13.2
+  origversion: null
+  status: outdated
+  summary: Source code documentation generator tool
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-or-later
 - repo: debian_unstable
   subrepo: sid/main
   srcname: doxygen
@@ -1093,14 +1044,6 @@
     - paolo.greppi@libpf.com
   categories:
     - devel
-- repo: xrepo
-  srcname: doxygen
-  visiblename: doxygen
-  version: 1.9.3
-  origversion: null
-  status: legacy
-  licenses:
-    - GPL-2.0
 - repo: debian_experimental
   subrepo: experimental/main
   srcname: doxygen
@@ -1309,23 +1252,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: doxygen
-  binnames:
-    - doxygen
-    - js-doxygen
-    - doxygen-doxywizard
-    - doxygen-latex
-  visiblename: doxygen
-  version: 1.14.0
-  origversion: 2:1.14.0-4.fc43
-  status: outdated
-  summary: A documentation system for C/C++
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: doxygen
   binnames:
@@ -1336,6 +1262,23 @@
   visiblename: doxygen
   version: 1.14.0
   origversion: 2:1.14.0-5.fc43
+  status: outdated
+  summary: A documentation system for C/C++
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: doxygen
+  binnames:
+    - doxygen
+    - js-doxygen
+    - doxygen-doxywizard
+    - doxygen-latex
+  visiblename: doxygen
+  version: 1.14.0
+  origversion: 2:1.14.0-4.fc43
   status: outdated
   summary: A documentation system for C/C++
   licenses:
@@ -1424,6 +1367,32 @@
   version: 1.18.0
   origversion: 1.18.0-r1
   status: newest
+  summary: Documentation system for most programming languages
+  maintainers:
+    - tamiko@gentoo.org
+  licenses:
+    - GPL-2
+  categories:
+    - app-text
+- repo: gentoo
+  srcname: app-text/doxygen
+  visiblename: app-text/doxygen
+  version: "9999"
+  origversion: null
+  status: rolling
+  summary: Documentation system for most programming languages
+  maintainers:
+    - tamiko@gentoo.org
+  licenses:
+    - GPL-2
+  categories:
+    - app-text
+- repo: liguros_stable
+  srcname: app-text/doxygen
+  visiblename: app-text/doxygen
+  version: "9999"
+  origversion: null
+  status: rolling
   summary: Documentation system for most programming languages
   maintainers:
     - tamiko@gentoo.org
@@ -1537,19 +1506,6 @@
 - repo: liguros_stable
   srcname: app-text/doxygen
   visiblename: app-text/doxygen
-  version: "9999"
-  origversion: null
-  status: rolling
-  summary: Documentation system for most programming languages
-  maintainers:
-    - tamiko@gentoo.org
-  licenses:
-    - GPL-2
-  categories:
-    - app-text
-- repo: liguros_stable
-  srcname: app-text/doxygen
-  visiblename: app-text/doxygen
   version: 1.13.2
   origversion: null
   status: legacy
@@ -1626,6 +1582,21 @@
   categories:
     - app-text
 - repo: macports
+  srcname: aqua/doxygen-launcher
+  binname: doxygen-launcher
+  visiblename: doxygen-launcher
+  version: 1.9.1
+  origversion: null
+  status: outdated
+  summary: Doxygen.app application bundle
+  maintainers:
+    - mcalhoun@macports
+    - marcuscalhoun-lopez@github
+  licenses:
+    - GPL-2
+  categories:
+    - aqua
+- repo: macports
   srcname: textproc/doxygen
   binname: doxygen
   visiblename: doxygen
@@ -1653,32 +1624,21 @@
     - GPL-2
   categories:
     - textproc
-- repo: nix_stable_24_05
+- repo: mageia_10
+  subrepo: core/release
   srcname: doxygen
+  binnames:
+    - doxygen
+    - doxygen-doxywizard
   visiblename: doxygen
-  version: 1.10.0
-  origversion: null
+  version: 1.16.1
+  origversion: 1:1.16.1-1.mga10
   status: outdated
-  summary: Source code documentation generator tool
-  maintainers:
-    - fallback-mnt-nix@repology
+  summary: A documentation system for C/C++
   licenses:
-    - GPL-2.0-or-later
-- repo: macports
-  srcname: aqua/doxygen-launcher
-  binname: doxygen-launcher
-  visiblename: doxygen-launcher
-  version: 1.9.1
-  origversion: null
-  status: outdated
-  summary: Doxygen.app application bundle
-  maintainers:
-    - mcalhoun@macports
-    - marcuscalhoun-lopez@github
-  licenses:
-    - GPL-2
+    - GPLv2+
   categories:
-    - aqua
+    - Development/Other
 - repo: mageia_cauldron
   subrepo: core/release
   srcname: doxygen
@@ -1741,17 +1701,6 @@
 - repo: manjaro_unstable
   subrepo: extra
   srcname: doxygen
-  binname: doxygen-docs
-  visiblename: doxygen-docs
-  version: 1.18.0
-  origversion: 1.18.0-2
-  status: newest
-  summary: Developer documentation for doxygen
-  licenses:
-    - GPL-2.0-or-later
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: doxygen
   binname: doxygen
   visiblename: doxygen
   version: 1.18.0
@@ -1760,12 +1709,23 @@
   summary: Documentation system for C++, C, Java, IDL and PHP
   licenses:
     - GPL-2.0-or-later
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: doxygen
+  binname: doxygen-docs
+  visiblename: doxygen-docs
+  version: 1.18.0
+  origversion: 1.18.0-2
+  status: newest
+  summary: Developer documentation for doxygen
+  licenses:
+    - GPL-2.0-or-later
 - repo: msys2_clang64
   srcname: mingw-w64-doxygen
   binname: mingw-w64-clang-x86_64-doxygen
   visiblename: mingw-w64-clang-x86_64-doxygen
   version: 1.18.0
-  origversion: 1.18.0-5
+  origversion: 1.18.0-6
   status: newest
   summary: A documentation system for C++, C, Java, IDL and PHP (mingw-w64)
   licenses:
@@ -1775,7 +1735,7 @@
   binname: mingw-w64-clang-aarch64-doxygen
   visiblename: mingw-w64-clang-aarch64-doxygen
   version: 1.18.0
-  origversion: 1.18.0-5
+  origversion: 1.18.0-6
   status: newest
   summary: A documentation system for C++, C, Java, IDL and PHP (mingw-w64)
   licenses:
@@ -1807,7 +1767,7 @@
   binname: mingw-w64-ucrt-x86_64-doxygen
   visiblename: mingw-w64-ucrt-x86_64-doxygen
   version: 1.18.0
-  origversion: 1.18.0-5
+  origversion: 1.18.0-6
   status: newest
   summary: A documentation system for C++, C, Java, IDL and PHP (mingw-w64)
   licenses:
@@ -1828,6 +1788,17 @@
     - stevep@mxlinux.org
   categories:
     - devel
+- repo: nix_stable_24_05
+  srcname: doxygen
+  visiblename: doxygen
+  version: 1.10.0
+  origversion: null
+  status: outdated
+  summary: Source code documentation generator tool
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-or-later
 - repo: nix_stable_24_05
   srcname: doxygen_gui
   visiblename: doxygen
@@ -1854,17 +1825,6 @@
   srcname: doxygen_gui
   visiblename: doxygen
   version: 1.10.0
-  origversion: null
-  status: outdated
-  summary: Source code documentation generator tool
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_25_05
-  srcname: doxygen
-  visiblename: doxygen
-  version: 1.13.2
   origversion: null
   status: outdated
   summary: Source code documentation generator tool
@@ -2017,6 +1977,32 @@
     - GPL+
   categories:
     - Unspecified
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: doxygen
+  binnames:
+    - doxygen
+    - doxygen-latex
+    - doxygen-doc
+    - doxygen-gui
+    - doxygen-doxyparse
+  visiblename: doxygen
+  version: 1.9.8
+  origversion: 1.9.8+ds-2.1
+  status: outdated
+  maintainers:
+    - paolo.greppi@libpf.com
+  categories:
+    - devel
+- repo: pclinuxos
+  srcname: doxygen
+  visiblename: doxygen
+  version: 1.18.0
+  origversion: 1.18.0-1pclos2026
+  status: newest
+  summary: A documentation system for C/C++
+  categories:
+    - Development/Other
 - repo: openeuler_22_03_lts_sp3
   srcname: doxygen
   binnames:
@@ -2148,6 +2134,18 @@
   summary: Doxygen - Source Code Documentation Tool
   categories:
     - Development/Distribution Tools
+- repo: pkgsrc_2026_2
+  srcname: devel/doxygen
+  binname: doxygen
+  visiblename: devel/doxygen
+  version: 1.17.0
+  origversion: null
+  status: outdated
+  summary: Documentation system for C++, Java, IDL and C
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
 - repo: openkylin_1_0
   subrepo: yangtze/main
   srcname: doxygen
@@ -2268,14 +2266,6 @@
     - GPL
   categories:
     - Applications/Development
-- repo: xrepo
-  srcname: doxygen
-  visiblename: doxygen
-  version: 1.9.5
-  origversion: null
-  status: legacy
-  licenses:
-    - GPL-2.0
 - repo: openmandriva_6_0
   subrepo: main/release
   srcname: doxygen
@@ -2470,32 +2460,6 @@
     - paolo.greppi@libpf.com
   categories:
     - devel
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: doxygen
-  binnames:
-    - doxygen
-    - doxygen-latex
-    - doxygen-doc
-    - doxygen-gui
-    - doxygen-doxyparse
-  visiblename: doxygen
-  version: 1.9.8
-  origversion: 1.9.8+ds-2.1
-  status: outdated
-  maintainers:
-    - paolo.greppi@libpf.com
-  categories:
-    - devel
-- repo: pclinuxos
-  srcname: doxygen
-  visiblename: doxygen
-  version: 1.18.0
-  origversion: 1.18.0-1pclos2026
-  status: newest
-  summary: A documentation system for C/C++
-  categories:
-    - Development/Other
 - repo: pisi_main
   subrepo: main
   srcname: office/misc/doxygen
@@ -2510,18 +2474,6 @@
     - GPLv2
   categories:
     - app:console
-- repo: pkgsrc_2026_2
-  srcname: devel/doxygen
-  binname: doxygen
-  visiblename: devel/doxygen
-  version: 1.17.0
-  origversion: null
-  status: outdated
-  summary: Documentation system for C++, Java, IDL and C
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
 - repo: pkgsrc_2026_3
   srcname: devel/doxygen
   binname: doxygen
@@ -2598,6 +2550,23 @@
   visiblename: doxygen
   version: 1.9.4
   origversion: 1.9.4-4
+  status: outdated
+  maintainers:
+    - paolo.greppi@libpf.com
+  categories:
+    - devel
+- repo: raspbian_stable
+  subrepo: main
+  srcname: doxygen
+  binnames:
+    - doxygen
+    - doxygen-latex
+    - doxygen-doc
+    - doxygen-gui
+    - doxygen-doxyparse
+  visiblename: doxygen
+  version: 1.9.8
+  origversion: 1.9.8+ds-2.1
   status: outdated
   maintainers:
     - paolo.greppi@libpf.com
@@ -2976,23 +2945,6 @@
   categories:
     - universe/devel
 - repo: ubuntu_24_04
-  subrepo: noble-updates/universe
-  srcname: doxygen
-  binnames:
-    - doxygen
-    - doxygen-latex
-    - doxygen-doc
-    - doxygen-gui
-    - doxygen-doxyparse
-  visiblename: doxygen
-  version: 1.9.8
-  origversion: 1.9.8+ds-2ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/devel
-- repo: ubuntu_24_04
   subrepo: noble/universe
   srcname: doxygen
   binnames:
@@ -3009,8 +2961,42 @@
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - universe/devel
+- repo: ubuntu_24_04
+  subrepo: noble-updates/universe
+  srcname: doxygen
+  binnames:
+    - doxygen
+    - doxygen-latex
+    - doxygen-doc
+    - doxygen-gui
+    - doxygen-doxyparse
+  visiblename: doxygen
+  version: 1.9.8
+  origversion: 1.9.8+ds-2ubuntu0.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/devel
 - repo: ubuntu_25_04
   subrepo: plucky/universe
+  srcname: doxygen
+  binnames:
+    - doxygen
+    - doxygen-latex
+    - doxygen-doc
+    - doxygen-gui
+    - doxygen-doxyparse
+  visiblename: doxygen
+  version: 1.9.8
+  origversion: 1.9.8+ds-2.1build1
+  status: outdated
+  maintainers:
+    - paolo.greppi@libpf.com
+  categories:
+    - universe/devel
+- repo: ubuntu_25_10
+  subrepo: questing/universe
   srcname: doxygen
   binnames:
     - doxygen
@@ -3041,23 +3027,6 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/devel
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: doxygen
-  binnames:
-    - doxygen
-    - doxygen-latex
-    - doxygen-doc
-    - doxygen-gui
-    - doxygen-doxyparse
-  visiblename: doxygen
-  version: 1.9.8
-  origversion: 1.9.8+ds-2.1build1
-  status: outdated
-  maintainers:
-    - paolo.greppi@libpf.com
   categories:
     - universe/devel
 - repo: ubuntu_26_04
@@ -3162,11 +3131,84 @@
 - repo: xrepo
   srcname: doxygen
   visiblename: doxygen
+  version: 1.9.3
+  origversion: null
+  status: legacy
+  licenses:
+    - GPL-2.0
+- repo: xrepo
+  srcname: doxygen
+  visiblename: doxygen
+  version: 1.9.5
+  origversion: null
+  status: legacy
+  licenses:
+    - GPL-2.0
+- repo: xrepo
+  srcname: doxygen
+  visiblename: doxygen
+  version: 1.9.6
+  origversion: null
+  status: legacy
+  licenses:
+    - GPL-2.0
+- repo: xrepo
+  srcname: doxygen
+  visiblename: doxygen
   version: 1.10.0
   origversion: null
   status: outdated
   licenses:
     - GPL-2.0
+- repo: amazon_2
+  srcname: doxygen
+  visiblename: doxygen
+  version: 1.8.5
+  origversion: 1:1.8.5-4.amzn2
+  status: outdated
+  summary: A documentation system for C/C++
+  licenses:
+    - GPL+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: doxygen
+  visiblename: doxygen
+  version: 1.8.5
+  origversion: 1:1.8.5-4.14.amzn1
+  status: outdated
+  summary: A documentation system for C/C++
+  licenses:
+    - GPLv2
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: doxygen
+  visiblename: doxygen
+  version: 1.8.5
+  origversion: 1:1.8.5-3.amzn2.0.2
+  status: outdated
+  summary: A documentation system for C/C++
+  licenses:
+    - GPL+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: doxygen
+  visiblename: doxygen
+  version: 1.8.5
+  origversion: 1:1.8.5-3.amzn2
+  status: outdated
+  summary: A documentation system for C/C++
+  licenses:
+    - GPL+
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: aix_osp
   srcname: doxygen
   visiblename: doxygen
@@ -3247,9 +3289,16 @@
 - repo: aix_osp
   srcname: doxygen
   visiblename: doxygen
-  version: 1.8.9.1
-  origversion: 1.8.9.1-1
-  status: outdated
+  version: 1.8.3.1
+  origversion: 1.8.3.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: doxygen
+  visiblename: doxygen
+  version: 1.8.3
+  origversion: 1.8.3-1
+  status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: doxygen
@@ -3289,15 +3338,15 @@
 - repo: aix_osp
   srcname: doxygen
   visiblename: doxygen
-  version: 1.8.9
-  origversion: 1.8.9-1
-  status: legacy
+  version: 1.8.9.1
+  origversion: 1.8.9.1-1
+  status: outdated
   vulnerable: true
 - repo: aix_osp
   srcname: doxygen
   visiblename: doxygen
-  version: 1.8.3.1
-  origversion: 1.8.3.1-1
+  version: 1.8.9
+  origversion: 1.8.9-1
   status: legacy
   vulnerable: true
 - repo: amazon_1
@@ -3312,55 +3361,6 @@
     - GPL+
   categories:
     - Development/Tools
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: doxygen
-  visiblename: doxygen
-  version: 1.8.5
-  origversion: 1:1.8.5-4.14.amzn1
-  status: outdated
-  summary: A documentation system for C/C++
-  licenses:
-    - GPLv2
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: doxygen
-  visiblename: doxygen
-  version: 1.8.5
-  origversion: 1:1.8.5-3.amzn2.0.2
-  status: outdated
-  summary: A documentation system for C/C++
-  licenses:
-    - GPL+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: doxygen
-  visiblename: doxygen
-  version: 1.8.5
-  origversion: 1:1.8.5-3.amzn2
-  status: outdated
-  summary: A documentation system for C/C++
-  licenses:
-    - GPL+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: doxygen
-  visiblename: doxygen
-  version: 1.8.5
-  origversion: 1:1.8.5-4.amzn2
-  status: outdated
-  summary: A documentation system for C/C++
-  licenses:
-    - GPL+
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: centos_7
   subrepo: os
@@ -3422,25 +3422,6 @@
     - devel
   vulnerable: true
 - repo: ubuntu_16_04
-  subrepo: xenial-updates/main
-  srcname: doxygen
-  binnames:
-    - doxygen
-    - doxygen-latex
-    - doxygen-doc
-    - doxygen-gui
-    - doxygen-dbg
-  visiblename: doxygen
-  version: 1.8.11
-  origversion: 1.8.11-1ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - helmut@subdivi.de
-  categories:
-    - devel
-  vulnerable: true
-- repo: ubuntu_16_04
   subrepo: xenial/main
   srcname: doxygen
   binnames:
@@ -3455,6 +3436,25 @@
   status: outdated
   maintainers:
     - doko@debian.org
+    - helmut@subdivi.de
+  categories:
+    - devel
+  vulnerable: true
+- repo: ubuntu_16_04
+  subrepo: xenial-updates/main
+  srcname: doxygen
+  binnames:
+    - doxygen
+    - doxygen-latex
+    - doxygen-doc
+    - doxygen-gui
+    - doxygen-dbg
+  visiblename: doxygen
+  version: 1.8.11
+  origversion: 1.8.11-1ubuntu0.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - helmut@subdivi.de
   categories:
     - devel
