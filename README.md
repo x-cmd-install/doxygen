@@ -14,15 +14,15 @@ x install doxygen
 
 ## Code insight
 
-Total: **583,538** lines of code across **1019** files in the top 5 languages.
+Total: **583,504** lines of code across **1021** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 190,813 | 81,275 | 17,314 | 43 |
-| Cpp | 144,300 | 13,016 | 11,033 | 237 |
-| CHeader | 134,562 | 48,630 | 20,313 | 399 |
-| Xml | 41,918 | 20 | 58 | 315 |
-| Python | 36,584 | 966 | 1,082 | 25 |
+| Cpp | 144,212 | 13,018 | 11,041 | 237 |
+| CHeader | 134,563 | 48,646 | 20,316 | 400 |
+| Xml | 41,936 | 20 | 58 | 316 |
+| Python | 36,619 | 967 | 1,082 | 25 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `Release_1_18_0` (2026-08-13)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-19
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 6,639 · **Forks**: 1,391 · **Open issues**: 8,333 · **Contributors**: 312
+- **Stars**: 6,638 · **Forks**: 1,391 · **Open issues**: 8,333 · **Contributors**: 314
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 3485 · **Open PRs**: 207 · **Closed issues**: 6606 · **Open issues**: 1727 · **Commits**: 13735
+- **Releases**: 21 · **Merged PRs**: 3488 · **Open PRs**: 204 · **Closed issues**: 6607 · **Open issues**: 1726 · **Commits**: 13747
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 23 | 8 | 0 | 17 | 83 |
-| last60d | 2026-10-20 | 0 | 54 | 10 | 3 | 28 | 225 |
-| 90d | 2026-09-20 | 0 | 74 | 10 | 4 | 55 | 266 |
-| last180d | 2026-06-22 | 1 | 159 | 12 | 21 | 81 | 573 |
-| 360d | 2025-12-24 | 4 | 352 | 16 | 87 | 106 | 1310 |
-| last720d | 2024-12-29 | 8 | 589 | 26 | 284 | 209 | 2287 |
+| 30d | 2026-11-20 | 0 | 26 | 5 | 0 | 17 | 82 |
+| last60d | 2026-10-21 | 0 | 56 | 7 | 3 | 27 | 179 |
+| 90d | 2026-09-21 | 0 | 76 | 7 | 4 | 54 | 260 |
+| last180d | 2026-06-23 | 1 | 160 | 9 | 20 | 80 | 564 |
+| 360d | 2025-12-25 | 4 | 355 | 12 | 87 | 106 | 1308 |
+| last720d | 2024-12-30 | 8 | 592 | 23 | 283 | 207 | 2294 |
 
 ## Release assets
 
@@ -80,25 +80,6 @@ Lowest-scoring checks:
 | [doxygen_manual-1.18.0.chm.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen_manual-1.18.0.chm.zip) | 14.4 MiB | `other` |
 | [doxygen_manual-1.18.0.pdf.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen_manual-1.18.0.pdf.zip) | 1.5 MiB | `other` |
 
-## Distribution status
-
-Reported by **264** distros on [repology.org](https://repology.org/project/doxygen). **68** are ✅ on the latest upstream release, **143** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.15.0` | 🪦 legacy |
-| Debian 14 | `1.15.0` | 🪦 legacy |
-| Debian 13 | `1.9.8` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.15.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.9.8` | ⚠️ outdated |
-| Arch | `1.18.0` | ✅ latest |
-| Homebrew | `1.18.0` | ✅ latest |
-| Fedora rawhide | `1.18.0` | ✅ latest |
-| Nix unstable | `1.17.0` | ⚠️ outdated |
-| Void | `1.14.0` | ⚠️ outdated |
-| Alpine edge | `1.18.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.18.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for doxygen lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `doxygen` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +89,4 @@ Install metadata for doxygen lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:31:57Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:26:21Z._
