@@ -26,13 +26,13 @@ Total: **586,053** lines of code across **1060** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.6 / 10**
+Overall score: **4.9 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 5/22 approved changesets -- score normalized to 2
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Security-Policy** (0/10) — security policy file not detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,641 · **Forks**: 1,392 · **Open issues**: 8,333 · **Contributors**: 314
+- **Stars**: 6,644 · **Forks**: 1,393 · **Open issues**: 8,333 · **Contributors**: 314
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 3492 · **Open PRs**: 203 · **Closed issues**: 6606 · **Open issues**: 1727 · **Commits**: 13767
+- **Releases**: 21 · **Merged PRs**: 3492 · **Open PRs**: 205 · **Closed issues**: 6606 · **Open issues**: 1727 · **Commits**: 13767
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 29 | 4 | 0 | 17 | 102 |
-| last60d | 2026-10-23 | 0 | 56 | 6 | 3 | 26 | 199 |
-| 90d | 2026-09-23 | 0 | 78 | 6 | 4 | 54 | 280 |
-| last180d | 2026-06-25 | 1 | 161 | 8 | 20 | 79 | 584 |
-| 360d | 2025-12-27 | 4 | 358 | 11 | 87 | 106 | 1328 |
-| last720d | 2025-01-01 | 8 | 593 | 22 | 278 | 207 | 2304 |
+| 30d | 2026-11-23 | 0 | 29 | 6 | 0 | 17 | 102 |
+| last60d | 2026-10-24 | 0 | 56 | 8 | 3 | 26 | 199 |
+| 90d | 2026-09-24 | 0 | 76 | 8 | 4 | 51 | 280 |
+| last180d | 2026-06-26 | 1 | 161 | 10 | 19 | 78 | 584 |
+| 360d | 2025-12-28 | 4 | 357 | 13 | 86 | 106 | 1328 |
+| last720d | 2025-01-02 | 8 | 591 | 24 | 274 | 207 | 2299 |
 
 ## Release assets
 
@@ -80,6 +80,25 @@ Lowest-scoring checks:
 | [doxygen_manual-1.18.0.chm.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen_manual-1.18.0.chm.zip) | 14.4 MiB | `other` |
 | [doxygen_manual-1.18.0.pdf.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen_manual-1.18.0.pdf.zip) | 1.5 MiB | `other` |
 
+## Distribution status
+
+Reported by **263** distros on [repology.org](https://repology.org/project/doxygen). **67** are ✅ on the latest upstream release, **143** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.15.0` | 🪦 legacy |
+| Debian 14 | `1.15.0` | 🪦 legacy |
+| Debian 13 | `1.9.8` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.15.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.9.8` | ⚠️ outdated |
+| Arch | `1.18.0` | ✅ latest |
+| Homebrew | `1.18.0` | ✅ latest |
+| Fedora rawhide | `1.18.0` | ✅ latest |
+| Nix unstable | `1.17.0` | ⚠️ outdated |
+| Void | `1.14.0` | ⚠️ outdated |
+| Alpine edge | `1.18.0` | ✅ latest |
+| openSUSE Tumbleweed | `1.18.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for doxygen lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `doxygen` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +108,4 @@ Install metadata for doxygen lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:55:02Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:23:02Z._
