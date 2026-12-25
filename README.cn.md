@@ -14,15 +14,15 @@ x install doxygen
 
 ## 代码洞察
 
-合计: **586,289** 行代码（覆盖前 5 种语言、共 **1063** 个文件）。
+合计: **586,813** 行代码（覆盖前 5 种语言、共 **1068** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | C | 190,812 | 81,266 | 17,314 | 43 |
-| Cpp | 144,336 | 13,301 | 11,140 | 248 |
+| Cpp | 144,366 | 13,316 | 11,148 | 249 |
 | CHeader | 134,587 | 48,676 | 20,325 | 405 |
-| Xml | 44,394 | 20 | 58 | 341 |
-| Python | 36,780 | 968 | 1,094 | 26 |
+| Xml | 44,768 | 20 | 58 | 345 |
+| Python | 36,858 | 968 | 1,098 | 26 |
 
 ## OpenSSF Scorecard 评分
 
@@ -43,27 +43,27 @@ x install doxygen
 ## 发布
 
 - **最新版本**: `Release_1_18_0` (2026-08-13)
-- **最近提交**: 2026-12-23
+- **最近提交**: 2026-12-24
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 6,644 · **Fork**: 1,393 · **开放 issue**: 8,333 · **贡献者**: 316
+- **Star**: 6,647 · **Fork**: 1,395 · **开放 issue**: 8,335 · **贡献者**: 316
 
 ## 累计统计
 
-- **发布数**: 21 · **已合并 PR**: 3495 · **开放 PR**: 201 · **已关闭 issue**: 6606 · **开放 issue**: 1727 · **提交数**: 13779
+- **发布数**: 21 · **已合并 PR**: 3495 · **开放 PR**: 203 · **已关闭 issue**: 6606 · **开放 issue**: 1729 · **提交数**: 13783
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 31 | 2 | 0 | 17 | 114 |
-| last60d | 2026-10-25 | 0 | 57 | 4 | 3 | 25 | 211 |
-| 90d | 2026-09-25 | 0 | 78 | 4 | 4 | 50 | 292 |
-| last180d | 2026-06-27 | 1 | 163 | 6 | 19 | 78 | 596 |
-| 360d | 2025-12-29 | 4 | 360 | 9 | 85 | 106 | 1340 |
-| last720d | 2025-01-03 | 7 | 592 | 20 | 273 | 207 | 2303 |
+| 30d | 2026-11-25 | 0 | 30 | 4 | 0 | 19 | 118 |
+| last60d | 2026-10-26 | 0 | 55 | 6 | 3 | 27 | 215 |
+| 90d | 2026-09-26 | 0 | 78 | 6 | 4 | 52 | 296 |
+| last180d | 2026-06-28 | 1 | 163 | 8 | 19 | 80 | 600 |
+| 360d | 2025-12-30 | 4 | 360 | 11 | 85 | 108 | 1344 |
+| last720d | 2025-01-04 | 7 | 592 | 21 | 272 | 209 | 2305 |
 
 ## Release 资产
 
@@ -80,25 +80,6 @@ x install doxygen
 | [doxygen_manual-1.18.0.chm.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen_manual-1.18.0.chm.zip) | 14.4 MiB | `other` |
 | [doxygen_manual-1.18.0.pdf.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen_manual-1.18.0.pdf.zip) | 1.5 MiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/doxygen) 上共有 **264** 个发行版报告此项目。**67** 个 ✅ 已是最新上游版本，**143** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.15.0` | 🪦 legacy |
-| Debian 14 | `1.15.0` | 🪦 legacy |
-| Debian 13 | `1.9.8` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.15.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.9.8` | ⚠️ outdated |
-| Arch | `1.18.0` | ✅ latest |
-| Homebrew | `1.18.0` | ✅ latest |
-| Fedora rawhide | `1.18.0` | ✅ latest |
-| Nix unstable | `1.17.0` | ⚠️ outdated |
-| Void | `1.14.0` | ⚠️ outdated |
-| Alpine edge | `1.18.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.18.0` | ✅ latest |
-
 ## 改进这些数据
 
 doxygen 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `doxygen` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -108,4 +89,4 @@ doxygen 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:30:28Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T06:38:14Z._

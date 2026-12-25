@@ -14,15 +14,15 @@ x install doxygen
 
 ## Code insight
 
-Total: **586,289** lines of code across **1063** files in the top 5 languages.
+Total: **586,813** lines of code across **1068** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 190,812 | 81,266 | 17,314 | 43 |
-| Cpp | 144,336 | 13,301 | 11,140 | 248 |
+| Cpp | 144,366 | 13,316 | 11,148 | 249 |
 | CHeader | 134,587 | 48,676 | 20,325 | 405 |
-| Xml | 44,394 | 20 | 58 | 341 |
-| Python | 36,780 | 968 | 1,094 | 26 |
+| Xml | 44,768 | 20 | 58 | 345 |
+| Python | 36,858 | 968 | 1,098 | 26 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `Release_1_18_0` (2026-08-13)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 6,644 · **Forks**: 1,393 · **Open issues**: 8,333 · **Contributors**: 316
+- **Stars**: 6,647 · **Forks**: 1,395 · **Open issues**: 8,335 · **Contributors**: 316
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 3495 · **Open PRs**: 201 · **Closed issues**: 6606 · **Open issues**: 1727 · **Commits**: 13779
+- **Releases**: 21 · **Merged PRs**: 3495 · **Open PRs**: 203 · **Closed issues**: 6606 · **Open issues**: 1729 · **Commits**: 13783
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 31 | 2 | 0 | 17 | 114 |
-| last60d | 2026-10-25 | 0 | 57 | 4 | 3 | 25 | 211 |
-| 90d | 2026-09-25 | 0 | 78 | 4 | 4 | 50 | 292 |
-| last180d | 2026-06-27 | 1 | 163 | 6 | 19 | 78 | 596 |
-| 360d | 2025-12-29 | 4 | 360 | 9 | 85 | 106 | 1340 |
-| last720d | 2025-01-03 | 7 | 592 | 20 | 273 | 207 | 2303 |
+| 30d | 2026-11-25 | 0 | 30 | 4 | 0 | 19 | 118 |
+| last60d | 2026-10-26 | 0 | 55 | 6 | 3 | 27 | 215 |
+| 90d | 2026-09-26 | 0 | 78 | 6 | 4 | 52 | 296 |
+| last180d | 2026-06-28 | 1 | 163 | 8 | 19 | 80 | 600 |
+| 360d | 2025-12-30 | 4 | 360 | 11 | 85 | 108 | 1344 |
+| last720d | 2025-01-04 | 7 | 592 | 21 | 272 | 209 | 2305 |
 
 ## Release assets
 
@@ -80,25 +80,6 @@ Lowest-scoring checks:
 | [doxygen_manual-1.18.0.chm.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen_manual-1.18.0.chm.zip) | 14.4 MiB | `other` |
 | [doxygen_manual-1.18.0.pdf.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen_manual-1.18.0.pdf.zip) | 1.5 MiB | `other` |
 
-## Distribution status
-
-Reported by **264** distros on [repology.org](https://repology.org/project/doxygen). **67** are ✅ on the latest upstream release, **143** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.15.0` | 🪦 legacy |
-| Debian 14 | `1.15.0` | 🪦 legacy |
-| Debian 13 | `1.9.8` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.15.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.9.8` | ⚠️ outdated |
-| Arch | `1.18.0` | ✅ latest |
-| Homebrew | `1.18.0` | ✅ latest |
-| Fedora rawhide | `1.18.0` | ✅ latest |
-| Nix unstable | `1.17.0` | ⚠️ outdated |
-| Void | `1.14.0` | ⚠️ outdated |
-| Alpine edge | `1.18.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.18.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for doxygen lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `doxygen` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +89,4 @@ Install metadata for doxygen lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:30:27Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:38:13Z._
