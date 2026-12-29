@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `Release_1_18_0` (2026-08-13)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-28
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 6,654 · **Forks**: 1,396 · **Open issues**: 8,336 · **Contributors**: 317
+- **Stars**: 6,654 · **Forks**: 1,397 · **Open issues**: 8,336 · **Contributors**: 317
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 3501 · **Open PRs**: 203 · **Closed issues**: 6606 · **Open issues**: 1730 · **Commits**: 13835
+- **Releases**: 21 · **Merged PRs**: 3504 · **Open PRs**: 203 · **Closed issues**: 6606 · **Open issues**: 1730 · **Commits**: 13843
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 33 | 5 | 0 | 16 | 147 |
-| last60d | 2026-10-29 | 0 | 60 | 6 | 3 | 26 | 240 |
-| 90d | 2026-09-29 | 0 | 82 | 6 | 4 | 52 | 345 |
-| last180d | 2026-07-01 | 1 | 166 | 8 | 19 | 81 | 639 |
-| 360d | 2026-01-02 | 4 | 362 | 11 | 85 | 109 | 1362 |
-| last720d | 2025-01-07 | 7 | 597 | 20 | 268 | 207 | 2348 |
+| 30d | 2026-11-29 | 0 | 36 | 5 | 0 | 16 | 155 |
+| last60d | 2026-10-30 | 0 | 62 | 6 | 2 | 26 | 248 |
+| 90d | 2026-09-30 | 0 | 83 | 6 | 4 | 51 | 353 |
+| last180d | 2026-07-02 | 1 | 168 | 8 | 19 | 81 | 647 |
+| 360d | 2026-01-03 | 4 | 365 | 11 | 85 | 109 | 1370 |
+| last720d | 2025-01-08 | 7 | 598 | 20 | 268 | 207 | 2349 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for doxygen lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:06:32Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:34:05Z._
