@@ -14,7 +14,7 @@ x install doxygen
 
 ## 代码洞察
 
-合计: **607,091** 行代码（覆盖前 5 种语言、共 **1090** 个文件）。
+合计: **607,116** 行代码（覆盖前 5 种语言、共 **1090** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
@@ -42,43 +42,44 @@ x install doxygen
 
 ## 发布
 
-- **最新版本**: `Release_1_18_0` (2026-08-13)
-- **最近提交**: 2026-12-28
-- **Release 含资产**: 10 个
+- **最新版本**: `Release_1_19_0` (2026-12-29)
+- **最近提交**: 2026-12-29
+- **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 6,654 · **Fork**: 1,397 · **开放 issue**: 8,336 · **贡献者**: 317
+- **Star**: 6,654 · **Fork**: 1,398 · **开放 issue**: 8,337 · **贡献者**: 317
 
 ## 累计统计
 
-- **发布数**: 21 · **已合并 PR**: 3504 · **开放 PR**: 203 · **已关闭 issue**: 6606 · **开放 issue**: 1730 · **提交数**: 13843
+- **发布数**: 22 · **已合并 PR**: 3504 · **开放 PR**: 205 · **已关闭 issue**: 6709 · **开放 issue**: 1628 · **提交数**: 13845
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 36 | 5 | 0 | 16 | 155 |
-| last60d | 2026-10-30 | 0 | 62 | 6 | 2 | 26 | 248 |
-| 90d | 2026-09-30 | 0 | 83 | 6 | 4 | 51 | 353 |
-| last180d | 2026-07-02 | 1 | 168 | 8 | 19 | 81 | 647 |
-| 360d | 2026-01-03 | 4 | 365 | 11 | 85 | 109 | 1370 |
-| last720d | 2025-01-08 | 7 | 598 | 20 | 268 | 207 | 2349 |
+| 30d | 2026-11-30 | 1 | 31 | 8 | 11 | 6 | 157 |
+| last60d | 2026-10-31 | 1 | 60 | 9 | 21 | 8 | 250 |
+| 90d | 2026-10-01 | 1 | 83 | 9 | 44 | 11 | 355 |
+| last180d | 2026-07-03 | 2 | 166 | 11 | 82 | 19 | 649 |
+| 360d | 2026-01-04 | 5 | 365 | 14 | 155 | 40 | 1372 |
+| last720d | 2025-01-09 | 8 | 597 | 23 | 348 | 127 | 2348 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [Doxygen-1.18.0-arm.dmg](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/Doxygen-1.18.0-arm.dmg) | 70.4 MiB | `other` |
-| [Doxygen-1.18.0-intel.dmg](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/Doxygen-1.18.0-intel.dmg) | 75.8 MiB | `other` |
-| [doxygen-1.18.0-mac-arm.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen-1.18.0-mac-arm.zip) | 44.7 MiB | `other` |
-| [doxygen-1.18.0-mac-intel.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen-1.18.0-mac-intel.zip) | 47.6 MiB | `other` |
-| [doxygen-1.18.0-setup.exe](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen-1.18.0-setup.exe) | 69.8 MiB | `other` |
-| [doxygen-1.18.0.linux.bin.tar.gz](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen-1.18.0.linux.bin.tar.gz) | 110.1 MiB | `native/unknown` |
-| [doxygen-1.18.0.src.tar.gz](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen-1.18.0.src.tar.gz) | 9.4 MiB | `native/unknown` |
-| [doxygen-1.18.0.windows.x64.bin.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen-1.18.0.windows.x64.bin.zip) | 45.3 MiB | `native/win/x64` |
-| [doxygen_manual-1.18.0.chm.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen_manual-1.18.0.chm.zip) | 14.4 MiB | `other` |
-| [doxygen_manual-1.18.0.pdf.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_18_0/doxygen_manual-1.18.0.pdf.zip) | 1.5 MiB | `other` |
+| [Doxygen-1.19.0-arm.dmg](https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/Doxygen-1.19.0-arm.dmg) | 70.8 MiB | `other` |
+| [Doxygen-1.19.0-intel.dmg](https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/Doxygen-1.19.0-intel.dmg) | 76.4 MiB | `other` |
+| [doxygen-1.19.0-mac-arm.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen-1.19.0-mac-arm.zip) | 45.0 MiB | `other` |
+| [doxygen-1.19.0-mac-intel.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen-1.19.0-mac-intel.zip) | 48.0 MiB | `other` |
+| [doxygen-1.19.0-setup.exe](https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen-1.19.0-setup.exe) | 70.1 MiB | `other` |
+| [doxygen-1.19.0.linux.arm64.bin.tar.gz](https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen-1.19.0.linux.arm64.bin.tar.gz) | 108.5 MiB | `native/linux/arm64` |
+| [doxygen-1.19.0.linux.bin.tar.gz](https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen-1.19.0.linux.bin.tar.gz) | 110.7 MiB | `native/unknown` |
+| [doxygen-1.19.0.src.tar.gz](https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen-1.19.0.src.tar.gz) | 9.8 MiB | `native/unknown` |
+| [doxygen-1.19.0.windows.x64.bin.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen-1.19.0.windows.x64.bin.zip) | 46.9 MiB | `native/win/x64` |
+| [doxygen_manual-1.19.0.chm.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen_manual-1.19.0.chm.zip) | 14.5 MiB | `other` |
+| [doxygen_manual-1.19.0.pdf.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen_manual-1.19.0.pdf.zip) | 1.5 MiB | `other` |
 
 ## 改进这些数据
 
@@ -89,4 +90,4 @@ doxygen 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:34:06Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:57:04Z._
