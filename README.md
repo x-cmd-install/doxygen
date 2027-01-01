@@ -14,14 +14,14 @@ x install doxygen
 
 ## Code insight
 
-Total: **606,977** lines of code across **1100** files in the top 5 languages.
+Total: **609,130** lines of code across **1133** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 190,812 | 81,266 | 17,314 | 43 |
-| Cpp | 145,189 | 13,568 | 11,283 | 260 |
-| CHeader | 134,051 | 49,326 | 20,805 | 412 |
-| Xml | 45,571 | 20 | 58 | 358 |
+| Cpp | 145,408 | 13,663 | 11,313 | 268 |
+| CHeader | 134,089 | 49,328 | 20,807 | 412 |
+| Xml | 47,416 | 20 | 58 | 383 |
 | Python | 37,646 | 979 | 1,121 | 27 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `Release_1_19_0` (2026-12-29)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 6,655 · **Forks**: 1,402 · **Open issues**: 8,345 · **Contributors**: 321
+- **Stars**: 6,657 · **Forks**: 1,402 · **Open issues**: 8,346 · **Contributors**: 323
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 3515 · **Open PRs**: 203 · **Closed issues**: 6710 · **Open issues**: 1635 · **Commits**: 13880
+- **Releases**: 22 · **Merged PRs**: 3525 · **Open PRs**: 198 · **Closed issues**: 6708 · **Open issues**: 1638 · **Commits**: 13913
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 42 | 6 | 13 | 12 | 192 |
-| last60d | 2026-11-01 | 1 | 71 | 7 | 23 | 14 | 285 |
-| 90d | 2026-10-02 | 1 | 94 | 7 | 45 | 17 | 390 |
-| last180d | 2026-07-04 | 2 | 177 | 9 | 83 | 26 | 684 |
-| 360d | 2026-01-05 | 5 | 375 | 12 | 155 | 45 | 1407 |
-| last720d | 2025-01-10 | 7 | 607 | 21 | 348 | 134 | 2375 |
+| 30d | 2026-12-02 | 1 | 51 | 1 | 11 | 15 | 225 |
+| last60d | 2026-11-02 | 1 | 81 | 2 | 20 | 17 | 318 |
+| 90d | 2026-10-03 | 1 | 104 | 2 | 43 | 20 | 423 |
+| last180d | 2026-07-05 | 2 | 187 | 4 | 81 | 29 | 717 |
+| 360d | 2026-01-06 | 4 | 383 | 7 | 151 | 48 | 1440 |
+| last720d | 2025-01-11 | 7 | 617 | 16 | 345 | 137 | 2407 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for doxygen lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:59:37Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:23:45Z._
