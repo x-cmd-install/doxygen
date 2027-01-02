@@ -14,13 +14,13 @@ x install doxygen
 
 ## Code insight
 
-Total: **609,130** lines of code across **1133** files in the top 5 languages.
+Total: **609,139** lines of code across **1133** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 190,812 | 81,266 | 17,314 | 43 |
-| Cpp | 145,408 | 13,663 | 11,313 | 268 |
-| CHeader | 134,089 | 49,328 | 20,807 | 412 |
+| Cpp | 145,416 | 13,663 | 11,314 | 268 |
+| CHeader | 134,090 | 49,328 | 20,807 | 412 |
 | Xml | 47,416 | 20 | 58 | 383 |
 | Python | 37,646 | 979 | 1,121 | 27 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `Release_1_19_0` (2026-12-29)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 6,657 · **Forks**: 1,402 · **Open issues**: 8,346 · **Contributors**: 323
+- **Stars**: 6,657 · **Forks**: 1,403 · **Open issues**: 8,346 · **Contributors**: 323
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 3525 · **Open PRs**: 198 · **Closed issues**: 6708 · **Open issues**: 1638 · **Commits**: 13913
+- **Releases**: 22 · **Merged PRs**: 3526 · **Open PRs**: 198 · **Closed issues**: 6708 · **Open issues**: 1638 · **Commits**: 13917
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 51 | 1 | 11 | 15 | 225 |
-| last60d | 2026-11-02 | 1 | 81 | 2 | 20 | 17 | 318 |
-| 90d | 2026-10-03 | 1 | 104 | 2 | 43 | 20 | 423 |
-| last180d | 2026-07-05 | 2 | 187 | 4 | 81 | 29 | 717 |
-| 360d | 2026-01-06 | 4 | 383 | 7 | 151 | 48 | 1440 |
-| last720d | 2025-01-11 | 7 | 617 | 16 | 345 | 137 | 2407 |
+| 30d | 2026-12-03 | 1 | 49 | 1 | 11 | 15 | 229 |
+| last60d | 2026-11-03 | 1 | 80 | 2 | 19 | 17 | 322 |
+| 90d | 2026-10-04 | 1 | 105 | 2 | 43 | 20 | 427 |
+| last180d | 2026-07-06 | 2 | 187 | 4 | 81 | 29 | 721 |
+| 360d | 2026-01-07 | 4 | 382 | 7 | 146 | 47 | 1444 |
+| last720d | 2025-01-12 | 7 | 618 | 15 | 345 | 137 | 2411 |
 
 ## Release assets
 
@@ -81,6 +81,25 @@ Lowest-scoring checks:
 | [doxygen_manual-1.19.0.chm.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen_manual-1.19.0.chm.zip) | 14.5 MiB | `other` |
 | [doxygen_manual-1.19.0.pdf.zip](https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen_manual-1.19.0.pdf.zip) | 1.5 MiB | `other` |
 
+## Distribution status
+
+Reported by **265** distros on [repology.org](https://repology.org/project/doxygen). **17** are ✅ on the latest upstream release, **194** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.15.0` | 🪦 legacy |
+| Debian 14 | `1.15.0` | 🪦 legacy |
+| Debian 13 | `1.9.8` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.15.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.9.8` | ⚠️ outdated |
+| Arch | `1.18.0` | ⚠️ outdated |
+| Homebrew | `1.19.0` | ✅ latest |
+| Fedora rawhide | `1.18.0` | ⚠️ outdated |
+| Nix unstable | `1.17.0` | ⚠️ outdated |
+| Void | `1.14.0` | ⚠️ outdated |
+| Alpine edge | `1.18.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.18.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for doxygen lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `doxygen` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +109,4 @@ Install metadata for doxygen lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:23:45Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:53:37Z._
