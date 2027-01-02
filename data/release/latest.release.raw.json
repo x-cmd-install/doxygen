@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 74236540,
       "digest": "sha256:2cd741aa34eec57b023c7e033cc67f769819499e257376b883f4b4b3c6fc0298",
-      "download_count": 17,
+      "download_count": 73,
       "created_at": "2026-12-29T22:36:35Z",
       "updated_at": "2026-12-29T22:36:43Z",
       "browser_download_url": "https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/Doxygen-1.19.0-arm.dmg"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 80160928,
       "digest": "sha256:78d3dc967216067782616bcd97b3714f3da4c977c0afb0fb072717d0d5b31b62",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-29T22:36:44Z",
       "updated_at": "2026-12-29T22:36:51Z",
       "browser_download_url": "https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/Doxygen-1.19.0-intel.dmg"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 47185389,
       "digest": "sha256:64c095b762646fdb172d7800cb30a42af54a7de1ef4e6cd517175773b4aa0c91",
-      "download_count": 22,
+      "download_count": 29,
       "created_at": "2026-12-29T22:36:52Z",
       "updated_at": "2026-12-29T22:36:57Z",
       "browser_download_url": "https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen-1.19.0-mac-arm.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 50284970,
       "digest": "sha256:91e80ef8d32ce4adae06c8df42ae44647b5a5080b2830068b42e6a714bf376aa",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-29T22:36:57Z",
       "updated_at": "2026-12-29T22:37:32Z",
       "browser_download_url": "https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen-1.19.0-mac-intel.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 73479192,
       "digest": "sha256:2f85d0295d30400e7d347c1f6f1ba3f3b9730c79195a8c42a890456f332c5933",
-      "download_count": 80,
+      "download_count": 97,
       "created_at": "2026-12-29T22:37:32Z",
       "updated_at": "2026-12-29T22:37:39Z",
       "browser_download_url": "https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen-1.19.0-setup.exe"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 113756600,
       "digest": "sha256:e08e2727a60dd1c71c8caec4e1fb81d70c1d5fd9010529b1d8d30e4239b0d513",
-      "download_count": 18,
+      "download_count": 22,
       "created_at": "2026-12-29T22:40:05Z",
       "updated_at": "2026-12-29T22:40:16Z",
       "browser_download_url": "https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen-1.19.0.linux.arm64.bin.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 116030921,
       "digest": "sha256:81b3d53e3bf0d99c809b027f12778bfd5f969d30a2a474d1c1c7e38a33e7eef9",
-      "download_count": 196,
+      "download_count": 364,
       "created_at": "2026-12-29T22:37:40Z",
       "updated_at": "2026-12-29T22:38:01Z",
       "browser_download_url": "https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen-1.19.0.linux.bin.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 10257929,
       "digest": "sha256:cc251f5cb22e567494d4438d4974fed676b89233bcbd1bcedc75fd5aff2a7f21",
-      "download_count": 147,
+      "download_count": 180,
       "created_at": "2026-12-29T22:38:02Z",
       "updated_at": "2026-12-29T22:38:15Z",
       "browser_download_url": "https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen-1.19.0.src.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 49207057,
       "digest": "sha256:aabee0ff8d34eaf597dcdffb721a5ec11152e3a285c0b59d4d1251c309d40feb",
-      "download_count": 318,
+      "download_count": 436,
       "created_at": "2026-12-29T22:38:15Z",
       "updated_at": "2026-12-29T22:38:33Z",
       "browser_download_url": "https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen-1.19.0.windows.x64.bin.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 15214462,
       "digest": "sha256:380d7c362e37bb6ad673b1cca035c9861e9ce8b8cbf32bb2fe4fe54f8a3cc1b7",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-29T22:38:33Z",
       "updated_at": "2026-12-29T22:38:35Z",
       "browser_download_url": "https://github.com/doxygen/doxygen/releases/download/Release_1_19_0/doxygen_manual-1.19.0.chm.zip"
